@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gesture Lock Lab</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header>
+      <p class="eyebrow">June 12, 2025 Project</p>
+      <h1>Gesture Lock Lab</h1>
+      <p>Create and test a 3x3 pattern lock. Draw by dragging across nodes.</p>
+    </header>
+
+    <section class="controls">
+      <button id="setMode">Set Mode</button>
+      <button id="unlockMode">Unlock Mode</button>
+      <button id="savePattern">Save Pattern</button>
+      <button id="resetAll">Reset</button>
+      <span id="modeTag">Mode: Set</span>
+      <span id="attemptTag">Attempts: 0</span>
+    </section>
+
+    <section class="board-wrap">
+      <div id="board" class="board" aria-label="gesture lock board"></div>
+    </section>
+
+    <p id="status" class="status">Draw a pattern with at least 4 nodes, then click Save Pattern.</p>
+    <p id="path" class="path">Current path: -</p>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
